@@ -1,4 +1,4 @@
-# EA3 — Simulación Bancaria M/M/1 · Banco de Colombia
+# EA3 Simulación
 
 Simulación de eventos discretos para optimizar la configuración de cajeros del Banco de Colombia. Desarrollado con SimPy en Python.
 
